@@ -5,8 +5,54 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: unzip -o doctor-app.zip -d project
+      - run: |
+          mkdir project
+          base64 -d <<'EOF' | tar -xJ -C project
+          /Td6WFoAAATm1rRGAgAhARYAAAB0L+Wj4E//CVxdABcL3ASAUDIm7h19G/PyyzPs7Pg38OrWeznB
+          vBtWH3VunhnX8ZVi1dutW8VtrRSGQpkg6gBUZhYzjFPmRgpt8ZeSgpEg8XlF1WrEaODy4dbgHMvT
+          uMO07QAHWb4YEfFuYYzjbnQMqeAPu/8heHxnfPFWK1t1mTIEJ8qGFhaL055KsfZKTUx6Jhmy63lX
+          oQSTvfzRKe8eWQM5aIrqXvpTsLfbo+bcHvmzgOaB0d+GLAG8MQHqCXDhFfZGhArSgIOi6sxR9D89
+          57DXNLp9W7RfrHGdL82XBWeOQ+ZBqn3tAyEmQ9/UuzpW9DArFrmDaH3flQb0FxtbTQNGMYcCugz4
+          BsEpM83Ms6f2O7GWlUUwU+IHWMIvWrIGJn+oWXrsywrqRCleZATivTNEUHruyWfaQhu92NyYM28e
+          C7LzcwWuzNXCJzYbRyIu7vdSv7AZ2vp5SiRY94YOaBAGuBzCJQClDM9L1z7tBglLnxPvDJrEBugc
+          23GoEwy6nlfk8ZCSggDgQGPDxCnHHqviGJmxvpeur09q0PdKuRYBSHrV2Job2G3j7R3870vIAsFI
+          3w1l7jQzubcCTlgsOtEnG5RtpJmFNIWvcLxShvR4WRYRjmoJPDT0WRMGKr2ExDjEj+WEJ1BhVFk5
+          7MiFF0hxeiZ2Qzfo8UCOeiDpGfNUCMNm49uhHWcA6TZlnU1uACOopdf//qluHucja432Q3hv+A5f
+          oGY01jv6PuEuZ1JPtpKqJl9OTcNDlomvKGimEjMucKv2QQMLel+oixN+2jkRekeR7h261SzgWHZJ
+          h5cSeKVaj7ioKIvUvllmZI7MmYsbWYQ8VOmuf3Us/cyu+MVZ07Kpq1+FTAZg7V27e/5pOwWyHAPS
+          5Qu0oJvqoRq4WxfisvIktAQyo8weX/N/Nv4v/FUYSTvl44tWheHQbmNEtBhwV9hv0i1jOBceTlwL
+          WQW5eSGWHMHVGBKuGQFnXjJYFd6iBpBUz0P7C5cZhV+hBvcZrS9Ouski1qEINx/vTdNew9t0dswR
+          1xGpEV9nxiheA+TxfuVyKetA2gJPHEWFZU+l2n04rGnXQ3/ob88r4Ehrhtzr8vx8l7acLXXqFBxY
+          PbMXk6CAZmuSTIeef1Avs9fhDIj3yLugYNCXTP9EKZyRMC28TL+7Ndsl54EqN2JJ0mSiq0vnoEsK
+          LlXKqwvIzusl9DvC/6siq/MioJt3YBOJqVwypOywzMsOnp1T9MCzErfAO7U07oUcn/Ps2qor7jHp
+          wwImju5OPzVXKO+kGv9gJzvNng8EHzIBQmnbNa9wcUkcSXRlMswL2uw+0otx1eBRjtcFiPc/uI/+
+          jzaHYr/HRTzcHc5uIiiKl/r+mOFTA2zbwMQngYla9IYr1GD9ziErgYXaPkm4//qzjTTK7avF26MB
+          3ceBdbCyFJkNBykJW4gk/wsh6L4Clt6SeVEaV8ucuiCtOHc00M7DKeKp5huRfaTuXkF8Vr+6iCtf
+          tU7SJMHbqZyRFK5FWaP4bi///sb2wJZSh0kQDGVRwXvSH0AxyvLoMcHOdKs8ULK7adPdjohoT8j0
+          J/SzA1xGNYShP12t3C+rWP+OcM0pca3VnMttM9Qgh0wTj+rqVEIh7bCa3RoqDdk62+3ELTgDh2ec
+          BM5SGKwGq3GeQhsYBs/ICD/p9hWSKe9gJo0TsDu+vUcWCwLGubhRUWi5vZ4tAU5cSc2ojAJp+MoT
+          URruoM75qXgbyn+EiJWinFDRAwaeFDYg+LgYG8TO6Isi3hEa2asdk9Oy9kjAiOt/37YZOp5Gv5OT
+          961cg/7n5Z0C7zJv0FjmSv1C2kWKYEA7gG6tdwOtsbFTv9+7Nf0/1+3MqGcibFUKwsFHTb9g37Z2
+          FDw2KfHe5hZY/6CgBLhYao/kXFV1p/s/BrRINSQY36Tc3CP+owFxHtmMyyZ4gSosMk4FLiQ4Sprk
+          iRuoR3ODcXjJj41s0JEweAou9hMlpvWffQUsFB4yttEQQPJqFzd7bPjeC43hjw2Fm5XviRYdbhW8
+          1Cy3jk2FS5YuZrLz93vUENhWjgDU3kWQ4uoGAMgf+3cwoRiHzQdzsGIPo6Iz9kUsMYQLhXYV5Ei8
+          lQsBESyTSKpNEaBW7UuST3gx1dV1CDUB08w3c3EKjEUG+coBqZs6wBM7Bg7XZwrzakSrdK0errau
+          cnERNgM86htUcWdx5z8crAMVe1vsT2H9nNh1/5eqgddlS5rFqz+/bOvkQeFXVASO2PgGDbni02z2
+          lGPDkfsacErDqJ3aOrEosupMYqV7V+J2x63HE9AWjAztXM5wI7Ahkw/ktVKaTeSHLL2pnVsFd16J
+          bsdM+MqkGZiC9n4gPqUhcC5emhKaZqJ6Jf/ILMfP2PSXNB3Za4ExOFM2hM/L1IlQXpUdrR1CjzPw
+          NTEHRt+Nn1mxEGcugRxpQIAMRC4vRu42qpDipd1CCnvlTLVMqDW4JWY0NlmpLS/PVhhXN3Gv1sCf
+          aSQfUMxbnQMeeCg2D/DDNvs6E5KkKeRFRZYUyX8Ng4pYmwId5Qk+7S6tdElwiKw1HocRv4gLN+gs
+          XZCbAKnMsDKcAGmQ87BtdrB/sItxkCh6psMOXHTsRkS8PbDPoMtkRwD8QhQzbcLfq1vRU8s7U4k0
+          Rq6Nvoeoz6YR2upYed2H5wb/rOm3J56oKvKJCuOYf+ix5cNFQHBSWVMxaiTwKeLUpeKnUCvf+bjh
+          aO14DTDuXxhxRHg3oD4Nin7+4MYljVEhEWMHEoOoehOHckprOM7wHj+b445ufc1FfnHcp1ubJSQ6
+          7YCYvKpaSOlQXlPTPihcSyG2Bam7fyNELQayVopRN5Mp7COBPgxYkkYyQPkwt+6bH5CCzStItdKo
+          S7MXwCyL2ncm+xA5mGzaEshaF2M1h9DVDIQ4w0JDLMVJ3tIwfz9sGegTZeNnSd9MuIdvdq9zTtrC
+          BI3xvC99CH9phnVS+ZRSjsTmttVZyti4XtZg9JCCssE7xQoZmy8o58tSGeBXX5JYZrNsj38MLDiS
+          /9y1U1LeS4jAqJa2FvPLm9bi/wvi/SCCL2hKIKAbXh4cVHhkc1mgCnzvJ1jPd8lY5H83OWrrkdH6
+          8eops/iz6YlQABjN3CZWDDSUPFntwzHEJgYfuSBsHidY6EiusyqLNqtlm9k55JGVrUVjPjtbFMQf
+          jh6NpnAKU1Sy7esg3UEWRlxF22qoIX1fWu0elxJzbXIAAKirv49Wy9BtAAH4EoCgAQBRUY4NscRn
+          +wIAAAAABFla
+          EOF
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
